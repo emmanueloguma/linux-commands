@@ -17,3 +17,5 @@ rm -r -f
 mkdir folder && touch file
 # command to read content in a file
 cat file
+# command to remove all folders in a folder by force
+rm ** -r -f
